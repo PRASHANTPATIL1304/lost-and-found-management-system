@@ -15,7 +15,7 @@
 <body>
 
     <div>
-        <h1 align="center">LOST AND FOUND Management</h1>
+        <h1 align="center">LOST AND FOUND MANAGEMENT</h1>
     </div>
 
     <div class="container mt-4 ">
@@ -31,33 +31,34 @@
 
                 <div class="mb-3">
                     <label class="form-label">Item Name</label>
-                    <input type="text" class="form-control" placeholder="Enter item name" required>
+                    <input type="text" class="form-control" id="itemName" placeholder="Enter item name" required>
                 </div>
 
                 <div class="mb-3">
                     <label class="form-label">Description</label>
-                    <textarea class="form-control" rows="3" placeholder="Enter item description" required></textarea>
+                    <textarea class="form-control" id="description" rows="3" placeholder="Enter item description"
+                        required></textarea>
                 </div>
 
                 <div class="mb-3">
                     <label class="form-label">Location</label>
-                    <input type="text" class="form-control" placeholder="Enter location" required>
+                    <input type="text" class="form-control" id="location" placeholder="Enter location" required>
                 </div>
 
                 <div class="mb-3">
                     <label class="form-label">Date</label>
-                    <input type="date" class="form-control" required>
+                    <input type="date" class="form-control" id="date" required>
                 </div>
 
                 <div class="mb-3">
                     <label class="form-label">Contact</label>
-                    <input type="tel" class="form-control" placeholder="Enter contact number" required>
+                    <input type="tel" class="form-control" id="contact" placeholder="Enter contact number" required>
                 </div>
 
                 <div class="mb-4">
                     <label class="form-label">Item Status</label>
 
-                    <select class="form-select" required>
+                    <select class="form-select" id="itemStatus" required>
                         <option value="">Select Status</option>
                         <option value="Lost">Lost</option>
                         <option value="Found">Found</option>
@@ -66,7 +67,7 @@
                 </div>
 
                 <div class="d-flex justify-content-center">
-                    <button type="submit" class="btn btn-primary submit-btn">
+                    <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
                         Submit Item
                     </button>
                 </div>
@@ -102,8 +103,6 @@
                     </thead>
 
                     <tbody id="itemTableBody">
-
-
 
                         <tr>
                             <td>1</td>
