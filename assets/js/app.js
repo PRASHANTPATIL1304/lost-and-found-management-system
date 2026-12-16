@@ -4,7 +4,6 @@ const cl = console.log;
 // READ FUNCTIONALITY
 
 let itemArr = [
-
     {
         itemId: "I101",
         itemName: "Mobile",
@@ -56,8 +55,8 @@ function templating(arr) {
                <button class="btn btn-sm btn-primary" onclick="onEdit()"> Edit</button>
 
                 <button class="btn btn-sm btn-danger" onclick="onDelete()">Delete</button>
-            /td>
-        </tr>`;
+            </td>
+        </tr> `;
 
     });
 
