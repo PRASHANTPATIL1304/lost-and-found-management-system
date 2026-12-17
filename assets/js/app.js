@@ -53,9 +53,9 @@ function templating(arr) {
                 <span class="status ${item.itemStatus}">${item.itemStatus}</span>
             </td>
             <td>
-               <button class="btn btn-sm btn-primary" onclick="onEdit()"> Edit</button>
+               <button class="btn btn-sm btn-primary" onclick="onEdit(this)"> Edit</button>
 
-                <button class="btn btn-sm btn-danger" onclick="onDelete()">Delete</button>
+                <button class="btn btn-sm btn-danger" onclick="onDelete(this)">Delete</button>
             /td>
         </tr>`;
 
