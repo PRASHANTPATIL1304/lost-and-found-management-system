@@ -4,7 +4,6 @@ const cl = console.log;
 // READ FUNCTIONALITY
 
 let itemArr = [
-
     {
         itemId: "I101",
         itemName: "Mobile",
