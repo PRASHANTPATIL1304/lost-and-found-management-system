@@ -1,5 +1,4 @@
 
-const cl = console.log;
 
 // READ FUNCTIONALITY
 
