@@ -1,4 +1,4 @@
-
+const cl=console.log ;
 
 const updateBtn = document.getElementById("updateBtn");
 const addTaskTitle = document.getElementById("addTaskTitle");
@@ -28,15 +28,9 @@ function onEdit(ele) {
 }
 
 
-
 function onItemUpdate() {
 
-
-
     let UPDATE_ID = localStorage.getItem("EDIT_ID");
-
-
-
 
     let UPDATED_OBJ = {
 
@@ -50,42 +44,23 @@ function onItemUpdate() {
 
     };
 
-
-
-
     let getIndex = itemArr.findIndex(item => {
 
         return item.itemId == UPDATE_ID;
 
     });
 
-
-
-
     itemArr[getIndex] = UPDATED_OBJ;
 
-
-
     saveToLocalStorage();
-
-
-
-
     templating(itemArr);
-
     itemForm.reset();
-
-
-
 
     updateBtn.classList.add("d-none");
     submitBtn.classList.remove("d-none");
 
     addTaskTitle.innerText = "Add Lost & Found Item";
-
     localStorage.removeItem("EDIT_ID");
-
-
 
 
     Swal.fire({
@@ -101,12 +76,9 @@ function onItemUpdate() {
 function onCancelEdit() {
 
     itemForm.reset();
-
     localStorage.removeItem("EDIT_ID");
-
     updateBtn.classList.add("d-none");
     submitBtn.classList.remove("d-none");
-
     addTaskTitle.innerText = "Add Lost & Found Item";
 
 }
@@ -115,6 +87,4 @@ function onCancelEdit() {
 
 
 cancelEdit.addEventListener("click", onCancelEdit);
-
-
 updateBtn.addEventListener("click", onItemUpdate);
