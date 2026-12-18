@@ -13,10 +13,8 @@ const itemStatusControl = document.getElementById("itemStatus");
 const submitBtn = document.getElementById("submitBtn");
 
 
-
-//Create functionality
-
 const onItemAdd = (eve) => {
+
     eve.preventDefault();
 
     let itemObj = {
@@ -27,12 +25,13 @@ const onItemAdd = (eve) => {
         date: dateControl.value,
         contact: contactControl.value,
         itemStatus: itemStatusControl.value
+
     };
 
     itemArr.push(itemObj);
     saveToLocalStorage();
     templating(itemArr);
-    itemForm.reset(); 
+    resetForm();
 
     Swal.fire(
         "Success!",
@@ -41,6 +40,7 @@ const onItemAdd = (eve) => {
     );
 
 };
+
 
 
 
