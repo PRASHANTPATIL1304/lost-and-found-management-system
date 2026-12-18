@@ -21,11 +21,11 @@ const onItemAdd = (eve) => {
 
     let itemObj = {
         itemId: "I" + Date.now(),
-        itemName: itemNameControl.value.trim(),
-        description: descriptionControl.value.trim(),
-        location: locationControl.value.trim(),
+        itemName: itemNameControl.value,
+        description: descriptionControl.value,
+        location: locationControl.value,
         date: dateControl.value,
-        contact: contactControl.value.trim(),
+        contact: contactControl.value,
         itemStatus: itemStatusControl.value
     };
 
