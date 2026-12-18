@@ -28,6 +28,7 @@ const onItemAdd = (eve) => {
 
     };
 
+
     itemArr.push(itemObj);
     saveToLocalStorage();
     templating(itemArr);
